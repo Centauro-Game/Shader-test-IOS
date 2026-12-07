@@ -2,6 +2,6 @@ name: "shader-test-ios"
 displayName: "Shader Test iOS"
 author: "Centauro_GameYT"
 description: "Mod de prueba con shader GLSL cargado desde GitHub."
-version: "1.0"
+version: "0.1.3.BETA"
 minGameVersion: "146"
 hidden: false
